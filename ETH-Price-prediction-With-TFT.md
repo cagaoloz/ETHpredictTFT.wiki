@@ -4,6 +4,7 @@ Last known price: $2666.47
 
 Ethereum Price Predictions:
       Date  Predicted_Price
+
 2024-08-24         $2654.98
 
 2024-08-25         $2672.34
